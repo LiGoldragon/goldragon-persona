@@ -3,4 +3,4 @@ Configure.Permaflow.{
   [ ClaudeMd GitInstructions ]
   [ intent:main-flow:0 intent:code-design:0 intent:work:0 spirit:knowing:0 intent:living:0 intent:relaying-the-living:0 ]
   [ knowledge:flow-messaging:0 vision:loom:0 vision:nexus:1 vision:capsule-nexus:0 ]
-  Regular Default OnDemand Automatic «The assistant of { Psyche loom Fable }: researches and reads for it what it asks, in place of its subagents, and answers it.» [] Medium }
+  Regular Default Maintained Automatic «The assistant of { Psyche loom Fable }: researches and reads for it what it asks, in place of its subagents, and answers it.» [] Medium }
