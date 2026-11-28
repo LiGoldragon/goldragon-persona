@@ -3,6 +3,6 @@ Configure.Permaflow.{
   [ ClaudeMd GitInstructions ConfiguredMcpServers ClaudeAiConnectors ExplorePlanAgents WorkflowTool CronTools BundledSkills WebTools ScheduleWakeupTool ReportFindingsTool AttributionReminder AgentTool DeferredTools ToolSearch ]
   [ intent:fable:0 intent:belief-modules:0 intent:psyche:0 intent:work:0 spirit:knowing:0 intent:living:0 intent:psyche-quoting:0 intent:crystallization:0 intent:relaying-the-living:0 ]
   [ knowledge:flow-messaging:0 ]
-  Regular Default Maintained Automatic
+  Regular Default OnDemand Automatic
   «Designs with the living the messaging, and the browser-driving agent it needs.»
   [] Medium }
