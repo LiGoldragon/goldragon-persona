@@ -1,10 +1,15 @@
 Configure.HarnessFlags.[
   { { Psyche book Haiku } «--disallowedTools SendMessage,ListAgents» }
-  { { Psyche operations Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche messaging Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche loom Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche ethos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche nexus Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche organism Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
+  { { Psyche operations Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche messaging Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche loom Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche ethos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche nexus Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche organism Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
   { { Psyche research Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
+  { { Psyche beliefReview Fable } «--disallowedTools SendMessage,DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
+  { { Psyche core Fable } «--disallowedTools SendMessage,DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
+  { { Psyche cosmology Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche nexusVariations Fable } «--disallowedTools SendMessage,DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
+  { { Psyche symbolism Fable } «--disallowedTools SendMessage,DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
 ]
