@@ -6,4 +6,5 @@ Configure.HarnessFlags.[
   { { Psyche ethos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
   { { Psyche nexus Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
   { { Psyche organism Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
+  { { Psyche research Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
 ]
