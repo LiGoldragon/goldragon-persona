@@ -16,4 +16,5 @@ Configure.HarnessFlags.[
   { { Psyche direction Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Psyche assistant Sonnet } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Mind facultyIdentity Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
+  { { Field criomos Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
 ]
