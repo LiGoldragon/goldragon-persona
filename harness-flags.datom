@@ -1,23 +1,23 @@
 Configure.HarnessFlags.[
-  { { Psyche book Haiku } «--disallowedTools SendMessage,ListAgents» }
-  { { Psyche operations Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche messaging Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche loom Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche ethos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche nexus Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche organism Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche book Haiku } «» }
+  { { Psyche operations Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche messaging Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche loom Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche ethos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche nexus Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche organism Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
   { { Psyche research Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche beliefReview Fable } «--disallowedTools SendMessage,DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche core Fable } «--disallowedTools SendMessage,DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche system Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche nexusVariations Fable } «--disallowedTools SendMessage,DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche symbolism Fable } «--disallowedTools SendMessage,DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
+  { { Psyche beliefReview Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
+  { { Psyche core Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
+  { { Psyche system Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche nexusVariations Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
+  { { Psyche symbolism Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
   { { Field weaving Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Psyche direction Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Psyche assistance Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Mind facultyIdentity Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Field criomos Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
-  { { Psyche criomos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
+  { { Psyche criomos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
   { { Mind matrixRename Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Mind flowMcp Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Mind hermes Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
