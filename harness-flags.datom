@@ -14,7 +14,7 @@ Configure.HarnessFlags.[
   { { Psyche symbolism Fable } «--disallowedTools SendMessage,DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
   { { Field weaving Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Psyche direction Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
-  { { Psyche assistance Sonnet } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
+  { { Psyche assistance Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Mind facultyIdentity Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Field criomos Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Psyche criomos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,SendMessage,DesignSync,CronCreate,CronDelete,CronList» }
