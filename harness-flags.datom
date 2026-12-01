@@ -19,6 +19,5 @@ Configure.HarnessFlags.[
   { { Field criomos Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Psyche criomos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
   { { Mind matrixRename Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
-  { { Mind flowMcp Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
   { { Mind hermes Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
 ]

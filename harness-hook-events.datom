@@ -1,0 +1,1 @@
+Configure.HarnessHookEvents.[ SessionStart PostToolUse UserPromptSubmit Stop SessionEnd ]

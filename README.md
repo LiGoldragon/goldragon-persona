@@ -14,3 +14,10 @@ form Flow 0.53.3 and later read:
 These files preserve the authored declarations. The running configuration is held in
 Flow's Memory, and the current Home deployment does not replay these files into it
 automatically.
+
+For the v0609 place, `nexus-v0609.datom`, `models.datom`, `model-efforts.datom`,
+`thresholds.datom`, `handover-policies.datom`, `harness-hook-events.datom`, the
+permaflow files and `harness-flags.datom` hold the live configuration as read by
+`flow-meta Configuration`; a permaflow file whose Address the live configuration
+does not hold, and its harness-flags entry, is a declaration kept for its next
+start. Every other v0609 family stands at the value a new Memory seeds.
