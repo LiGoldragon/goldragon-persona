@@ -22,5 +22,6 @@ Configure.HarnessFlags.[
   { { Mind hermes Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
   { { Mind flowMcp Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
   { { Mind loomReview Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Mind ethosReview Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
   { { Psyche visualizer Sonnet } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
 ]
