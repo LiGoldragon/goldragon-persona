@@ -1,23 +1,26 @@
 Configure.HarnessFlags.[
-  { { Psyche book Haiku } «» }
-  { { Psyche operations Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche messaging Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche loom Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche ethos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche nexus Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche organism Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche research Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche beliefReview Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche core Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche system Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Psyche nexusVariations Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Psyche symbolism Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck» }
-  { { Field weaving Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
-  { { Psyche direction Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
-  { { Psyche assistance Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
-  { { Mind facultyIdentity Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
-  { { Field criomos Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
-  { { Psyche criomos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList» }
-  { { Mind matrixRename Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
-  { { Mind hermes Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync» }
+  { { Psyche book Haiku } «--disallowedTools EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche operations Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche messaging Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche loom Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche ethos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche nexus Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche organism Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche research Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche beliefReview Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche core Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche system Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications,TaskStop» }
+  { { Psyche nexusVariations Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche symbolism Fable } «--disallowedTools DesignSync,CronCreate,CronDelete,CronList,Artifact,ArtifactComments,ArtifactData,ArtifactCheck,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Field weaving Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche direction Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche assistance Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Mind facultyIdentity Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Field criomos Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche criomos Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Mind matrixRename Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Mind hermes Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Mind flowMcp Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Mind loomReview Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
+  { { Psyche visualizer Sonnet } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications» }
 ]
