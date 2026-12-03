@@ -21,3 +21,10 @@ permaflow files and `harness-flags.datom` hold the live configuration as read by
 `flow-meta Configuration`; a permaflow file whose Address the live configuration
 does not hold, and its harness-flags entry, is a declaration kept for its next
 start. Every other v0609 family stands at the value a new Memory seeds.
+
+For the v0670 place, the HarnessFlags family is `harness-flags-v0670.datom`, not
+`harness-flags.datom`: a Configure.HarnessFlags replaces the whole family, so each
+place's file is whole. The two differ only in Book's entry, which at v0670 adds
+`--mcp-config` naming the flow-only MCP file Home writes at every activation
+(CriomOS-home `flow-0670.nix`, `criomosHome.flow0670.flowOnlyMcpFile`). Any other
+change to a seat's flags goes into both files while both places run.
