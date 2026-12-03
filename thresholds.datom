@@ -1,1 +1,1 @@
-Configure.Thresholds.[ { claude-fable-5-2 330000 } { claude-haiku-5-5 200000 } { claude-opus-5-5 200000 } { claude-sonnet-5-5 200000 } { gpt-6-luna 250000 } { gpt-6.1-terra 272000 } { gpt-6.2-astra 250000 } { gpt-6.2-sol 272000 } ]
+Configure.Thresholds.[ { claude-fable-5-2 330000 } { claude-haiku-5-5 200000 } { claude-opus-5-5 280000 } { claude-sonnet-5-5 200000 } { gpt-6-luna 250000 } { gpt-6.1-terra 272000 } { gpt-6.2-astra 250000 } { gpt-6.2-sol 272000 } ]
