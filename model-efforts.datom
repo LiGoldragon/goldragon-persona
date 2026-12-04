@@ -3,6 +3,6 @@ Configure.ModelEffort.{ Fable Fable.High }
 Configure.ModelEffort.{ Haiku Haiku.Medium }
 Configure.ModelEffort.{ Luna Luna.Medium }
 Configure.ModelEffort.{ Opus Opus.Medium }
-Configure.ModelEffort.{ Sol Sol.Medium }
+Configure.ModelEffort.{ Sol Sol.High }
 Configure.ModelEffort.{ Sonnet Sonnet.Medium }
 Configure.ModelEffort.{ Terra Terra.Low }
