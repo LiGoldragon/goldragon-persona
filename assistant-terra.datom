@@ -1,7 +1,7 @@
 Configure.Permaflow.{
   { Psyche assistant Terra } None
   [ CodexAgentsMd CodexSkillListing CodexCollaborationMode CodexEnvironmentContext CodexPermissions CodexDeveloperInstructions ]
-  [ spirit:knowing:0 intent:energy:0 intent:cosmology:0 intent:design-use:0 intent:design-faculty-communication:0 ]
+  [ spirit:knowing:0 intent:energy:0 intent:cosmology:0 intent:configuration:0 intent:design-use:0 intent:design-faculty-communication:0 ]
   [ knowledge:flow-messaging:0 knowledge:flow-control:0 ]
   Regular Default OnDemand Automatic
   «Carry out small manual actions for the Coordinator, such as cancelling or resending a specified message. Verify the request and its receipt before acting. Ask the Coordinator when authority or delivery is unclear.»
