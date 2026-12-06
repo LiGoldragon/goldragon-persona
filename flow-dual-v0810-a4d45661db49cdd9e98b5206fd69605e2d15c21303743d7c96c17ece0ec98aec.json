@@ -1,0 +1,1 @@
+{"mcpServers":{"flow":{"args":["/run/user/1001/nexus/v0670/flow.sock"],"command":"/nix/store/wwql472fwz5xdrvb2xwyj3azg5yl3vj1-rust_flow-mcp-0.2.6-bin/bin/flow-mcp","type":"stdio"},"flow-next":{"args":["/run/user/1001/nexus/v0810/flow.sock"],"command":"/nix/store/wwql472fwz5xdrvb2xwyj3azg5yl3vj1-rust_flow-mcp-0.2.6-bin/bin/flow-mcp","type":"stdio"}}}
