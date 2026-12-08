@@ -21,9 +21,14 @@ flow-only `--mcp-config`; Next writes its own Claude MCP configuration),
 `domains.datom` (whole; System is a fixed word and is not listed),
 `send-servers.datom` (the executable of the Codex app-server behind Next's
 Codex socket, paired with the flow-mcp beside Next's daemon; that second path
-changes at each deploy until Next derives it), and one
-`Configure.PermaflowAtAddress` file per address Next holds, named as the
-address's file here and carrying its Role. Models, thresholds, handover
+changes at each deploy until Next derives it), one file for each other value
+Next's Configuration and Faculties read (`waits.datom`, `default-minutes.datom`,
+`successor-recovery-text.datom`, `added-roles.datom` and the like, each named
+for its value), and one `Configure.PermaflowAtAddress` file per address Next
+holds, named as the address's file here and carrying its Faculty. The values
+left at their unconfigured start (the handover archive and count, the harness
+hook, the investigation address and the context warning policies) have no file:
+no Configure request writes Unconfigured, None or an empty list for them. Models, thresholds, handover
 policies, hook events and model efforts are the files here, the same for both
 places. A permaflow file here with no file in `main/` waits until its address is
 first started on Next.

@@ -1,0 +1,1 @@
+Configure.SuccessorRecoveryText.«Your predecessor reached its emergency context threshold and was refreshed at rest without writing a handover. Recover what your open requests need from its transcript before you continue.»
