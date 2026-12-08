@@ -24,7 +24,9 @@ Codex socket, paired with the flow-mcp beside Next's daemon; that second path
 changes at each deploy until Next derives it), one file for each other value
 Next's Configuration and Faculties read (`waits.datom`, `default-minutes.datom`,
 `successor-recovery-text.datom`, `added-roles.datom` and the like, each named
-for its value), and one `Configure.PermaflowAtAddress` file per address Next
+for its value; `socket-link-directory.datom` is the links directory, and the
+flow tool path beside it is not recorded, as Next gives each thread the
+flow-mcp beside its own daemon whatever path is stored), and one `Configure.PermaflowAtAddress` file per address Next
 holds, named as the address's file here and carrying its Faculty. The values
 left at their unconfigured start (the handover archive and count, the harness
 hook, the investigation address and the context warning policies) have no file:
