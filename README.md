@@ -12,3 +12,14 @@ entry, is a declaration kept for its next start. A Configure.HarnessFlags replac
 the whole family, so its file is whole. Book's entry adds `--mcp-config` naming the
 flow-only MCP file Home writes at every activation (CriomOS-home `flow-0670.nix`,
 `criomosHome.flow0670.flowOnlyMcpFile`).
+
+For the v0810 place, Next, the directory `v0810/` is the authored form of what its
+`flow-meta Configuration`, `Harnesses` and `Faculties` read: `nexus.datom`,
+`harnesses.datom` (Codex and Claude), `harness-flags.datom` (A's flags without A's
+flow-only `--mcp-config`; Next writes its own Claude MCP configuration),
+`domains.datom` (whole; System is a fixed word and is not listed), and one
+`Configure.PermaflowAtAddress` file per address Next holds, named as the
+address's file here and carrying its Role. Models, thresholds, handover
+policies, hook events and model efforts are the files here, the same for both
+places. A permaflow file here with no file in `v0810/` waits until its address is
+first started on Next.
