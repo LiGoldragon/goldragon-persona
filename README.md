@@ -17,7 +17,10 @@ For the v0810 place, Next, the directory `v0810/` is the authored form of what i
 `flow-meta Configuration`, `Harnesses` and `Faculties` read: `nexus.datom`,
 `harnesses.datom` (Codex and Claude), `harness-flags.datom` (A's flags without A's
 flow-only `--mcp-config`; Next writes its own Claude MCP configuration),
-`domains.datom` (whole; System is a fixed word and is not listed), and one
+`domains.datom` (whole; System is a fixed word and is not listed),
+`send-servers.datom` (the executable of the Codex app-server behind Next's
+Codex socket, paired with the flow-mcp beside Next's daemon; that second path
+changes at each deploy until Next derives it), and one
 `Configure.PermaflowAtAddress` file per address Next holds, named as the
 address's file here and carrying its Role. Models, thresholds, handover
 policies, hook events and model efforts are the files here, the same for both
