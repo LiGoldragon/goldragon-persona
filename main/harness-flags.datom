@@ -32,4 +32,5 @@ Configure.HarnessFlags.[
   { { Mind listener Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications,ListAgents,SendMessage» }
   { { Psyche cosmology Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,CronCreate,CronDelete,CronList,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications,TaskStop,SendMessage,Bash,Glob,Grep,WebSearch,WebFetch,ListAgents --tools Read,Write,Edit» }
   { { Psyche assistanceDesign Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications,ListAgents,SendMessage» }
+  { { Psyche assistanceCosmology Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications,ListAgents,SendMessage» }
 ]
