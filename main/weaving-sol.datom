@@ -10,4 +10,4 @@ Configure.Amend.{ { Operation Weaving } Add.LeaveOut.ReportFindingsTool }
 Configure.Amend.{ { Operation Weaving } Add.LeaveOut.AttributionReminder }
 Configure.Amend.{ { Operation Weaving } Add.LeaveOut.ClaudeMd }
 Configure.Amend.{ { Operation Weaving } Add.LeaveOut.GitInstructions }
-Configure.Amend.{ { Operation Weaving } Effort.Opus.High }
+Configure.Amend.{ { Operation Weaving } Effort.Native.high }

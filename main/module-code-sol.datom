@@ -10,4 +10,4 @@ Configure.Amend.{ { Code ModuleCode } Add.LeaveOut.ReportFindingsTool }
 Configure.Amend.{ { Code ModuleCode } Add.LeaveOut.AttributionReminder }
 Configure.Amend.{ { Code ModuleCode } Add.LeaveOut.ClaudeMd }
 Configure.Amend.{ { Code ModuleCode } Add.LeaveOut.GitInstructions }
-Configure.Amend.{ { Code ModuleCode } Effort.Opus.ExtraHigh }
+Configure.Amend.{ { Code ModuleCode } Effort.Native.xhigh }

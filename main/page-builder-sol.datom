@@ -10,4 +10,4 @@ Configure.Amend.{ { Code PageBuilder } Add.LeaveOut.ReportFindingsTool }
 Configure.Amend.{ { Code PageBuilder } Add.LeaveOut.AttributionReminder }
 Configure.Amend.{ { Code PageBuilder } Add.LeaveOut.ClaudeMd }
 Configure.Amend.{ { Code PageBuilder } Add.LeaveOut.GitInstructions }
-Configure.Amend.{ { Code PageBuilder } Effort.Opus.ExtraHigh }
+Configure.Amend.{ { Code PageBuilder } Effort.Native.xhigh }
