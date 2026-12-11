@@ -1,8 +1,10 @@
+web_search = "disabled"
 approval_policy = "never"
 sandbox_mode = "read-only"
 cli_auth_credentials_store = "file"
 
 [features]
+apps = false
 shell_tool = false
 shell_snapshot = false
 multi_agent = false
