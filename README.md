@@ -38,3 +38,20 @@ first started on Next.
 
 The directory `looks/` holds her looks: each picture the machine is shown by on
 Matrix, with the prompt it was made from.
+
+At the 0.98.4 cutover, Curriculum projects the tracked agent packets.
+The deploy-only template `docs/cutover-0984/project-roles.datom.in` names
+the full owned set: 17 Claude, 10 Codex and 6 Pi. Primary's output inventory
+lists all 33; its old provenance records only 27. For builder, searcher and
+log-reader on Claude and Codex, the mappings use the tracked packet's name,
+surface and the matching role declaration at Curriculum 0.3.26. Compare
+all three sources again before use: omitting an owned output can prune it.
+
+Supply the matched Curriculum socket and a disposable workspace as Datom
+strings. Use `curriculum-project` with the selected P1 sources; require
+`RolesProjected.33`, the same path set and fresh provenance with matching
+hashes for **all 33** packets. Check operational examples against 0.98.4.
+Protected vision and intent remain unmodified. If composition or verification
+fails, do not use those packets on main. Only at the authorized cutover
+publish the verified projection, its output inventory and its provenance
+together; on rollback restore them together with the previous sources.
