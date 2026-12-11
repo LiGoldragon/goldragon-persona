@@ -1,0 +1,12 @@
+[Unit]
+Description=Opt-in Codex app-server without shell or subagent tools
+
+[Service]
+Type=simple
+Environment=CODEX_HOME=%h/.local/state/nexus/main/codex-shellfree
+UMask=0077
+ExecStart=/nix/store/9w5pr64qbvhxirh0mz435jg8h5pypbq6-codex-plain-0.171.0/bin/codex app-server --remote-control --listen unix://%h/.local/state/nexus/main/codex-shellfree/app-server-control/app-server-control.sock
+Restart=on-failure
+
+[Install]
+WantedBy=default.target

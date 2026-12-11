@@ -1,0 +1,15 @@
+approval_policy = "never"
+sandbox_mode = "read-only"
+cli_auth_credentials_store = "file"
+
+[features]
+shell_tool = false
+shell_snapshot = false
+multi_agent = false
+
+[features.multi_agent_v2]
+enabled = false
+disable_native_tools = true
+
+[projects."/home/li/primary"]
+trust_level = "trusted"
