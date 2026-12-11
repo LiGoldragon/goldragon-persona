@@ -35,3 +35,6 @@ no Configure request writes Unconfigured, None or an empty list for them. Models
 policies, hook events and model efforts are the files here, the same for both
 places. A permaflow file here with no file in `main/` waits until its address is
 first started on Next.
+
+The directory `looks/` holds her looks: each picture the machine is shown by on
+Matrix, with the prompt it was made from.
