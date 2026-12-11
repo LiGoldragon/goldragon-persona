@@ -50,5 +50,5 @@ Configure.HarnessFlags.[
   { { Mind energy Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications,ListAgents,SendMessage» }
   { { Mind sema Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications,ListAgents,SendMessage» }
   { { Mind communication Opus } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications,ListAgents,SendMessage» }
-  { { Field operator Luna } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications,ListAgents,SendMessage» }
+  { { Mind translatorFable Fable } «--disallowedTools Artifact,ArtifactComments,ArtifactData,ArtifactCheck,DesignSync,EnterWorktree,ExitWorktree,Monitor,RemoteTrigger,LSP,NotebookEdit,PushNotification,ReadNotifications,ListAgents,SendMessage» }
 ]
