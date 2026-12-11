@@ -2,4 +2,4 @@ Configure.PermaflowAtAddress.{ { Mind criomosImplementer Opus } { Code CriomOS }
 Configure.NextModel.{ { Code CriomOS } Sol }
 Configure.Amend.{ { Code CriomOS } Add.LeaveOut.AgentsMd }
 Configure.Amend.{ { Code CriomOS } Add.LeaveOut.SkillListing }
-Configure.Amend.{ { Code CriomOS } Effort.Sol.High }
+Configure.Amend.{ { Code CriomOS } Effort.Sol.ExtraHigh }
