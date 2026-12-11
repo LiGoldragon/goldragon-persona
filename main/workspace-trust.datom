@@ -1,0 +1,1 @@
+Configure.WorkspaceTrust.{ Claude UnderHome.«.claude.json» [ Key.«projects» TrustRoot Key.«hasTrustDialogAccepted» ] «true» RepositoryMainCheckout }
