@@ -3,3 +3,4 @@ Configure.NextModel.{ { Direction System } Astra }
 Configure.Amend.{ { Direction System } Add.LeaveOut.AgentsMd }
 Configure.Amend.{ { Direction System } Add.LeaveOut.SkillListing }
 Configure.Amend.{ { Direction System } Effort.Astra.Medium }
+Configure.Amend.{ { Direction System } Add.LeaveOut.NoShell }
