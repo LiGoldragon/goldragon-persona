@@ -1,4 +1,4 @@
-Configure.Wait.{ AgentStart 30000 }
+Configure.Wait.{ AgentStart 120000 }
 Configure.Wait.{ PaneReady 5000 }
 Configure.Wait.{ HerdrReply 30000 }
 Configure.Wait.{ CurriculumExchange 30000 }
