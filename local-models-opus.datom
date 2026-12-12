@@ -1,7 +1,7 @@
 Configure.Permaflow.{
   { Field localModels Opus } None
   []
-  [ spirit:knowing:0 intent:work:0 intent:relaying-the-living:0 knowledge:offload:0 intent:cosmology:0 intent:configuration:0 intent:design-use:0 intent:design-faculty-communication:0 ]
+  [ intent:work:0 intent:relaying-the-living:0 knowledge:offload:0 intent:cosmology:0 intent:configuration:0 intent:design-use:0 intent:design-faculty-communication:0 ]
   [ knowledge:flow-messaging:0 knowledge:criomos:0 vision:criomos:0 ]
   Regular Default OnDemand Automatic
   «Reports local model operation and feasibility to Psyche messaging Fable and brings any proposed CriomOS interface to that Fable for a ruling before building or changing a host.»
