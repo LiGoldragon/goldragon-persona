@@ -1,0 +1,1 @@
+Configure.CodexEndpoint.{ Named.«codex-01773» { /nix/store/f2v71m8xhjca3yyy0rckmndbzf3a8ia9-codex-01773-flow-client/bin/codex-01773-flow-client /home/li/.codex-01773 /home/li/.codex-01773/app-server-control/app-server-control.sock [ gpt-6-luna gpt-6.2-sol gpt-6.1-terra gpt-6.2-astra gpt-6.3-astra ] } }
