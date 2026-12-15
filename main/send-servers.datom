@@ -1,1 +1,1 @@
-Configure.SendServers.[ { /nix/store/9w5pr64qbvhxirh0mz435jg8h5pypbq6-codex-plain-0.171.0/bin/codex /nix/store/iyr7kff6h0sg4iyv73bpfy2z6p3c69d3-flow-workspace-0.95.2/bin/flow-mcp } { /nix/store/8r8jmcf18h2iji2gkijx5y0vzml2mmwz-codex-plain-0.177.3/bin/codex /nix/store/pmn1nn8srdx1x9j38maniyqdp3sc4ixb-flow-workspace-0.102.11/bin/flow-mcp } ]
+Configure.SendServers.[ { /nix/store/8r8jmcf18h2iji2gkijx5y0vzml2mmwz-codex-plain-0.177.3/bin/codex /nix/store/pmn1nn8srdx1x9j38maniyqdp3sc4ixb-flow-workspace-0.102.11/bin/flow-mcp } ]
