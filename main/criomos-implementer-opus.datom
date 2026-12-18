@@ -10,4 +10,4 @@ Configure.Amend.{ { Code CriomOS } Add.LeaveOut.ReportFindingsTool }
 Configure.Amend.{ { Code CriomOS } Add.LeaveOut.AttributionReminder }
 Configure.Amend.{ { Code CriomOS } Add.LeaveOut.ClaudeMd }
 Configure.Amend.{ { Code CriomOS } Add.LeaveOut.GitInstructions }
-Configure.Amend.{ { Code CriomOS } Effort.Opus.High }
+Configure.Amend.{ { Code CriomOS } Effort.Opus.ExtraHigh }
