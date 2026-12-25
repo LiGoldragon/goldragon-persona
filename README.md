@@ -36,5 +36,13 @@ policies, hook events and model efforts are the files here, the same for both
 places. A permaflow file here with no file in `main/` waits until its address is
 first started on Next.
 
+The directory `next/` is the authored form of what the new Flow Nexus holds, the
+one that runs beside `main` at the place `next`. Its Memory starts empty, and
+nothing replays these files into it: `settings.datom` is given whole, as
+`flow-meta-next "$(cat next/settings.datom)"`, and names the harnesses with what
+each feature does, the models with their refresh sizes, and the texts a thread
+is given; each other file is one permaflow, one `Edit` on a line, minted and set
+by `next/set.sh <file>`.
+
 The directory `looks/` holds her looks: each picture the machine is shown by on
 Matrix, with the prompt it was made from.
