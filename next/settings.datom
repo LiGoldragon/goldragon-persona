@@ -37,69 +37,69 @@ MintPermaflow gives Minted.k7p2, a new permaflow, then EditPermaflow.{ k7p2 Addr
 Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refused.… says why a request was not done.»
     «One request, as its datom.» }
   [ { Claude
-      [ { «--session-id» «» Session } ]
-      [ { «--resume» «» Session } ]
-      [ { «--remote-control» «New Flow » Title } { «--name» «New Flow » Title } { «--system-prompt-file» «» SystemPromptFile } { «--model» «» ModelName } { «--effort» «» EffortLevel } ]
+      [ { --session-id «» Session } ]
+      [ { --resume «» Session } ]
+      [ { --remote-control «New Flow » Title } { --name «New Flow » Title } { --system-prompt-file «» SystemPromptFile } { --model «» ModelName } { --effort «» EffortLevel } ]
       [
-        Arguments.[ «--dangerously-skip-permissions» ]
-        Json.{ «--mcp-config» mcpServers Server.«{"type":"stdio","alwaysLoad":true}» }
-        List.{ «--disallowedTools» [ DesignSync EnterWorktree ExitWorktree Monitor RemoteTrigger LSP NotebookEdit PushNotification ReadNotifications ListAgents SendMessage ] }
-        Json.{ «--settings» permissions JsonText.«{"defaultMode":"bypassPermissions"}» }
-        Json.{ «--settings» hooks Hooks.[
+        Arguments.[ --dangerously-skip-permissions ]
+        Json.{ --mcp-config mcpServers Server.«{"type":"stdio","alwaysLoad":true}» }
+        List.{ --disallowedTools [ DesignSync EnterWorktree ExitWorktree Monitor RemoteTrigger LSP NotebookEdit PushNotification ReadNotifications ListAgents SendMessage ] }
+        Json.{ --settings permissions JsonText.«{"defaultMode":"bypassPermissions"}» }
+        Json.{ --settings hooks Hooks.[
           { UserPromptSubmit None Prompted.{ [ «<task-notification>» ] [ «<pasted_content » «</pasted_content » ] } }
           { Stop None Rested }
           { SessionEnd Some.clear Ended }
-          { SessionEnd Some.«prompt_input_exit|logout» Left }
+          { SessionEnd Some.prompt_input_exit|logout Left }
           { SessionStart Some.resume Reopened.«Your harness had ended, and is open again on this same conversation: what it had running in the background is gone.» } ] } ]
       [
-        { NoClaudeAiConnectors [ Environment.{ ENABLE_CLAUDEAI_MCP_SERVERS «false» } ] }
-        { NoConfiguredMcpServers [ Arguments.[ «--strict-mcp-config» ] ] }
-        { NoAgentTool [ List.{ «--disallowedTools» [ Agent ] } ] }
-        { NoExplorePlanAgents [ Environment.{ CLAUDE_CODE_DISABLE_EXPLORE_PLAN_AGENTS «1» } ] }
-        { NoFileTools [ List.{ «--disallowedTools» [ Read Edit Write ] } ] }
-        { NoWorkflowTool [ Environment.{ CLAUDE_CODE_DISABLE_WORKFLOWS «1» } List.{ «--disallowedTools» [ Workflow ] } ] }
-        { NoScheduleWakeupTool [ List.{ «--disallowedTools» [ ScheduleWakeup ] } ] }
-        { NoReportFindingsTool [ List.{ «--disallowedTools» [ ReportFindings ] } ] }
-        { NoCronTools [ Environment.{ CLAUDE_CODE_DISABLE_CRON «1» } ] }
-        { NoWebTools [ List.{ «--disallowedTools» [ WebFetch WebSearch ] } ] }
-        { NoSkillTool [ Arguments.[ «--disable-slash-commands» ] List.{ «--disallowedTools» [ Skill ] } ] }
-        { NoBundledSkills [ Environment.{ CLAUDE_CODE_DISABLE_BUNDLED_SKILLS «1» } ] }
-        { NoClaudeMd [ Environment.{ CLAUDE_CODE_DISABLE_CLAUDE_MDS «1» } ] }
-        { NoGitInstructions [ Environment.{ CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS «1» } ] }
-        { NoAttributionReminder [ Json.{ «--settings» attribution JsonText.«{"commit":"","pr":""}» } ] }
-        { NoToolSearch [ List.{ «--disallowedTools» [ ToolSearch ] } ] }
-        { NoBashTool [ List.{ «--disallowedTools» [ Bash ] } ] }
-        { NoArtifactTool [ List.{ «--disallowedTools» [ Artifact ArtifactComments ArtifactData ArtifactCheck ] } ] }
-        { DirectionMatrix [ Arguments.[ «--mcp-config» «/home/li/.local/state/nexus/main/direction-matrix/reference-0.9.0.json» ] ] } ]
+        { NoClaudeAiConnectors [ Environment.{ ENABLE_CLAUDEAI_MCP_SERVERS false } ] }
+        { NoConfiguredMcpServers [ Arguments.[ --strict-mcp-config ] ] }
+        { NoAgentTool [ List.{ --disallowedTools [ Agent ] } ] }
+        { NoExplorePlanAgents [ Environment.{ CLAUDE_CODE_DISABLE_EXPLORE_PLAN_AGENTS 1 } ] }
+        { NoFileTools [ List.{ --disallowedTools [ Read Edit Write ] } ] }
+        { NoWorkflowTool [ Environment.{ CLAUDE_CODE_DISABLE_WORKFLOWS 1 } List.{ --disallowedTools [ Workflow ] } ] }
+        { NoScheduleWakeupTool [ List.{ --disallowedTools [ ScheduleWakeup ] } ] }
+        { NoReportFindingsTool [ List.{ --disallowedTools [ ReportFindings ] } ] }
+        { NoCronTools [ Environment.{ CLAUDE_CODE_DISABLE_CRON 1 } ] }
+        { NoWebTools [ List.{ --disallowedTools [ WebFetch WebSearch ] } ] }
+        { NoSkillTool [ Arguments.[ --disable-slash-commands ] List.{ --disallowedTools [ Skill ] } ] }
+        { NoBundledSkills [ Environment.{ CLAUDE_CODE_DISABLE_BUNDLED_SKILLS 1 } ] }
+        { NoClaudeMd [ Environment.{ CLAUDE_CODE_DISABLE_CLAUDE_MDS 1 } ] }
+        { NoGitInstructions [ Environment.{ CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS 1 } ] }
+        { NoAttributionReminder [ Json.{ --settings attribution JsonText.«{"commit":"","pr":""}» } ] }
+        { NoToolSearch [ List.{ --disallowedTools [ ToolSearch ] } ] }
+        { NoBashTool [ List.{ --disallowedTools [ Bash ] } ] }
+        { NoArtifactTool [ List.{ --disallowedTools [ Artifact ArtifactComments ArtifactData ArtifactCheck ] } ] }
+        { DirectionMatrix [ Arguments.[ --mcp-config /home/li/.local/state/nexus/main/direction-matrix/reference-0.9.0.json ] ] } ]
       [ esc ]
-      [ «ctrl+s» ]
+      [ ctrl+s ]
       [] }
     { Codex
       []
       [ { resume «» Session } ]
-      [ { «--model» «» ModelName } { «-c» «model_reasoning_effort=» EffortLevel } { «-c» «model_instructions_file=» SystemPromptFile } ]
+      [ { --model «» ModelName } { -c model_reasoning_effort= EffortLevel } { -c model_instructions_file= SystemPromptFile } ]
       [
-        Environment.{ CODEX_HOME «/home/li/.local/state/nexus/next/flow/codex» }
-        Arguments.[ «--no-daemon» «--ask-for-approval» «never» «--sandbox» «danger-full-access» «--dangerously-bypass-hook-trust» ]
-        Toml.{ «-c» hooks Hooks.[
+        Environment.{ CODEX_HOME /home/li/.local/state/nexus/next/flow/codex }
+        Arguments.[ --no-daemon --ask-for-approval never --sandbox danger-full-access --dangerously-bypass-hook-trust ]
+        Toml.{ -c hooks Hooks.[
           { UserPromptSubmit None Prompted.{ [] [] } }
           { Stop None Rested }
           { SessionEnd None Left }
           { SessionStart Some.resume Reopened.«Your harness had ended, and is open again on this same conversation: what it had running in the background is gone.» } ] }
-        Toml.{ «-c» mcp_servers Server.«{"env_vars":["FLOW_ID","FLOW_SOCKET"]}» }
-        Arguments.[ «-c» «features.apps=false» ]
-        Arguments.[ «-c» «tui.animations=false» ] ]
+        Toml.{ -c mcp_servers Server.«{"env_vars":["FLOW_ID","FLOW_SOCKET"]}» }
+        Arguments.[ -c features.apps=false ]
+        Arguments.[ -c tui.animations=false ] ]
       [
-        { NoAgentsMd [ Arguments.[ «-c» «project_doc_max_bytes=0» ] ] }
-        { NoSkillListing [ Arguments.[ «-c» «skills.include_instructions=false» ] ] }
-        { NoCollaborationMode [ Arguments.[ «-c» «include_collaboration_mode_instructions=false» ] ] }
-        { NoEnvironmentContext [ Arguments.[ «-c» «include_environment_context=false» ] ] }
-        { NoPermissions [ Arguments.[ «-c» «include_permissions_instructions=false» ] ] }
-        { NoDeveloperInstructions [ Arguments.[ «-c» «developer_instructions=""» ] Arguments.[ «-c» «features.multi_agent_v2.root_agent_usage_hint_text=""» ] Arguments.[ «-c» «features.multi_agent_v2.multi_agent_mode_hint_text=""» ] ] }
-        { NoShell [ Arguments.[ «-c» «features.shell_tool=false» ] Arguments.[ «-c» «features.shell_snapshot=false» ] Arguments.[ «-c» «features.multi_agent=false» ] Arguments.[ «-c» «features.multi_agent_v2.disable_native_tools=true» ] ] } ]
+        { NoAgentsMd [ Arguments.[ -c project_doc_max_bytes=0 ] ] }
+        { NoSkillListing [ Arguments.[ -c skills.include_instructions=false ] ] }
+        { NoCollaborationMode [ Arguments.[ -c include_collaboration_mode_instructions=false ] ] }
+        { NoEnvironmentContext [ Arguments.[ -c include_environment_context=false ] ] }
+        { NoPermissions [ Arguments.[ -c include_permissions_instructions=false ] ] }
+        { NoDeveloperInstructions [ Arguments.[ -c developer_instructions="" ] Arguments.[ -c features.multi_agent_v2.root_agent_usage_hint_text="" ] Arguments.[ -c features.multi_agent_v2.multi_agent_mode_hint_text="" ] ] }
+        { NoShell [ Arguments.[ -c features.shell_tool=false ] Arguments.[ -c features.shell_snapshot=false ] Arguments.[ -c features.multi_agent=false ] Arguments.[ -c features.multi_agent_v2.disable_native_tools=true ] ] } ]
       [ esc ]
-      [ «ctrl+e» space «ctrl+u» ]
-      [ «ctrl+y» backspace ] } ]
+      [ ctrl+e space ctrl+u ]
+      [ ctrl+y backspace ] } ]
   [ { Astra Codex gpt-6.3-astra Native.medium 230000 }
     { Fable Claude claude-fable-5-2 Native.high 330000 }
     { Haiku Claude claude-haiku-5-5 Native.medium 100000 }
