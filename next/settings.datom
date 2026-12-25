@@ -5,7 +5,7 @@ Configure.{
   /home/li/primary
   { Outside Flow }
   [ Spirit Intent ]
-  «Your handover is due. Call the flow tool with Keep.{ { Role Domain } Text.«…» } for the whole text, or Keep.{ { Role Domain } Path.`…` } for one file in your own flow folder. Put your own address in place of { Role Domain }. Answer that the handover is given. Keep itself does not replace your flow.»
+  «Your handover is due. Call the flow tool with Keep.{ { Role Domain } Text.«The whole handover» } for the whole text, or Keep.{ { Role Domain } Path./absolute/path } for one file in your own flow folder. Put your own address in place of { Role Domain }. Answer that the handover is given. Keep itself does not replace your flow. What you have running ends when your flow is closed.»
   «Go on from where you were cut off, and with what is still open for you.»
   3
   /run/user/1001/nexus/next/flow/bin/flow-hook
@@ -27,12 +27,12 @@ Interrupt.{ { Code example } Order.«…» } stops it, then sends.
 SendSeveral.[ ToOne.{ { Code example } Order.«…» } ToSeveral.{ [ { Code example } { Direction System } ] Notice.«…» } ]
 Remind.{ { Direction System } 30 «…» } reminds that address in 30 minutes.
 Start.{ Code example } starts it from its last flow’s handover; StartWith.{ { Code example } None } starts it without one. TakeDown.{ Code example } ends it.
-Refresh.{ Code example } starts its next flow from the handover it gave; if none is available it asks for one and the old flow stays. RefreshWith.{ { Code example } Some.Path.`…` } uses that file this once.
+Refresh.{ Code example } starts its next flow from the handover it gave; if none is available it asks for one and the old flow stays. RefreshWith.{ { Code example } Some.Path./absolute/path } uses that file this once.
 HarnessReset.{ Code example } ends its harness and opens it again, on the same conversation.
-Keep.{ { Role Domain } Text.«…» } or Keep.{ { Role Domain } Path.`…` } gives your flow’s one handover; use your own address. When the next flow starts, the translator reads the file whole as it is then. Keep answers Kept; it does not start another flow.
+Keep.{ { Role Domain } Text.«The whole handover» } or Keep.{ { Role Domain } Path./absolute/path } gives your flow’s one handover; use your own address. When the next flow starts, the translator reads the file whole as it is then. Keep answers Kept; it does not start another flow.
 Read.{ Code example } shows its permaflow, and what is still open there.  Metaflows lists every address, MetaflowsWithIds with what runs.
 SendPermaflow.{ k7p2 Notice.«…» } and SendFlow.{ f58186 Notice.«…» } send by ID.
-MintPermaflow gives Minted.k7p2, a new permaflow, then EditPermaflow.{ k7p2 Address.{ Code example } }, and so Model.Opus, Effort.Native.high, Purpose.«…», Modules.[ { Intent chat Single.0 } ], Features.[ NoBashTool ], Root./home/li/primary.
+MintPermaflow gives Minted.k7p2, a new permaflow, then EditPermaflow.{ k7p2 Address.{ Code example } }, and so Model.Opus, Effort.Native.high, Purpose.«…», Modules.[ { Intent chat Single.0 } ], Features.[ NoBashTool ], Root./home/li/primary. StartWith.{ { Code example } None } starts its first flow.
 
 Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refused.… says why a request was not done.»
     «One request, as its datom.» }
