@@ -8,17 +8,49 @@ Configure.{
   «Your handover is due. Write what the next flow needs to go on from here, and give it by calling the flow tool with Keep.«…», the text whole. Let that call be the last: the next flow is started from it at once, and takes your place. What you have running ends with you.»
   «Go on from where you were cut off, and with what is still open for you.»
   3
-  [ { claude
-      Claude
+  /run/user/1001/nexus/next/flow/bin/flow-hook
+  { /run/user/1001/nexus/next/flow/bin/flow-mcp
+    flow
+    «The Flow Nexus: one request, as its datom, answered with the answer’s datom. The sender is never written.
+
+An address is { Role Domain }, as { Direction System }; a word that is new begins small, as in { Code example }. A message goes to one with Send:
+Send.{ { Direction System } Question.«…» } gives Sent.q3w5, the id of what was sent: admitted, not yet read.
+
+What can be sent so:
+Order.«…»  Question.«…»  Notice.«…»  Task.{ 30 «…» }, with its minutes  Living.{ «context» «his words» }
+Result.{ q3w5 «…» }, the answer to the Question q3w5  Done.{ h6j8 «…» }, the answer to the Task h6j8
+Withdrawal.{ q3w5 «…» }, to the one you asked: what you asked as q3w5 is asked no more
+
+What reaches you has its sender first, then its id: Question.{ { Direction System } q3w5 «…» } is asked by Direction System. You answer it by calling this tool with Send.{ { Direction System } Result.{ q3w5 «…» } }, before your turn ends: what you say in chat reaches no thread. A Task is answered in the same way with its Done; the others take no answer.
+
+Interrupt.{ { Code example } Order.«…» } stops it, then sends.
+SendSeveral.[ ToOne.{ { Code example } Order.«…» } ToSeveral.{ [ { Code example } { Direction System } ] Notice.«…» } ]
+Remind.{ { Direction System } 30 «…» } reminds that address in 30 minutes.
+Start.{ Code example } starts its flow, from its last handover where it gave one.  TakeDown.{ Code example } ends it.
+Refresh.{ Code example } asks it for its handover, and starts its next flow from it at once.
+HarnessReset.{ Code example } ends its harness and opens it again, on the same conversation.
+Keep.«…» gives your own handover, the whole text as one string, in the place of the one before. Where it was asked for, your next flow is started from it at once, and takes your place: let that call be the last.
+Read.{ Code example } shows its permaflow, and what is still open there.  Metaflows lists every address, MetaflowsWithIds with what runs.
+SendPermaflow.{ k7p2 Notice.«…» } and SendFlow.{ f58186 Notice.«…» } send by ID.
+MintPermaflow gives Minted.k7p2, a new permaflow, then EditPermaflow.{ k7p2 Address.{ Code example } }, and so Model.Opus, Effort.Native.high, Purpose.«…», Modules.[ { Intent chat Single.0 } ], Features.[ NoBashTool ], Root./home/li/primary.
+
+Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refused.… says why a request was not done.»
+    «One request, as its datom.» }
+  [ { Claude
       [ { «--session-id» «» Session } ]
       [ { «--resume» «» Session } ]
-      [ { «--remote-control» «New Flow » Title } { «--name» «New Flow » Title } { «--system-prompt-file» «» SystemPromptFile } { «--model» «» ModelName } { «--effort» «» EffortLevel } { «--settings» «» Properties } ]
+      [ { «--remote-control» «New Flow » Title } { «--name» «New Flow » Title } { «--system-prompt-file» «» SystemPromptFile } { «--model» «» ModelName } { «--effort» «» EffortLevel } ]
       [
         Arguments.[ «--dangerously-skip-permissions» ]
-        Arguments.[ «--mcp-config» «{"mcpServers": {"flow": {"type": "stdio", "command": "/run/user/1001/nexus/next/flow/bin/flow-mcp", "args": ["{ flow «The Flow Nexus: one request, as its datom, answered with the answer’s datom. The sender is never written.\n\nAn address is { Role Domain }, as { Direction System }. A message goes to one with Send:\nSend.{ { Direction System } Question.«…» } gives Sent.q3w5, the id of what was sent: admitted, not yet read.\n\nWhat can be sent so:\nOrder.«…»  Question.«…»  Notice.«…»  Task.{ 30 «…» }, with its minutes  Living.{ «context» «his words» }\nResult.{ q3w5 «…» }, the answer to the Question q3w5  Done.{ h6j8 «…» }, the answer to the Task h6j8\nWithdrawal.{ q3w5 «…» }, to the one you asked: what you asked as q3w5 is asked no more\n\nWhat reaches you has its sender first, then its id: Question.{ { Direction System } q3w5 «…» } is asked by Direction System. You answer it by calling this tool with Send.{ { Direction System } Result.{ q3w5 «…» } }, before your turn ends: what you say in chat reaches no thread. A Task is answered in the same way with its Done; the others take no answer.\n\nInterrupt.{ { Code Example } Order.«…» } stops it, then sends.\nSendSeveral.[ ToOne.{ { Code Example } Order.«…» } ToSeveral.{ [ { Code Example } { Direction System } ] Notice.«…» } ]\nRemind.{ { Direction System } 30 «…» } reminds that address in 30 minutes.\nStart.{ Code Example } starts its flow, from its last handover where it gave one.  TakeDown.{ Code Example } ends it.\nRefresh.{ Code Example } asks it for its handover, and starts its next flow from it at once.\nHarnessReset.{ Code Example } ends its harness and opens it again, on the same conversation.\nKeep.«…» gives your own handover, the whole text as one string, in the place of the one before. Where it was asked for, your next flow is started from it at once, and takes your place: let that call be the last.\nRead.{ Code Example } shows its permaflow, and what is still open there.  Metaflows lists every address, MetaflowsWithIds with what runs.\nSendPermaflow.{ k7p2 Notice.«…» } and SendFlow.{ f58186 Notice.«…» } send by ID.\nMintPermaflow gives Minted.k7p2, a new permaflow, then EditPermaflow.{ k7p2 Address.{ Code Example } }, and so Model.Opus, Effort.Native.high, Purpose.«…», Modules.[ { Intent chat Single.0 } ], Features.[ NoBashTool ], Root./home/li/primary.\n\nDown.{ Code Example }: nothing runs there, and nothing sent there is kept. Refused.… says why a request was not done.» «One request, as its datom.» 10000 }"], "alwaysLoad": true}}}» ]
+        Json.{ «--mcp-config» mcpServers Server.«{"type":"stdio","alwaysLoad":true}» }
         List.{ «--disallowedTools» [ DesignSync EnterWorktree ExitWorktree Monitor RemoteTrigger LSP NotebookEdit PushNotification ReadNotifications ListAgents SendMessage ] }
-        Property.{ permissions «{"defaultMode":"bypassPermissions"}» }
-        Property.{ hooks «{"UserPromptSubmit":[{"hooks":[{"type":"command","command":"/run/user/1001/nexus/next/flow/bin/flow-hook '{ Prompted.[ «Order.{» «Question.{» «Living.{» «Result.{» «Notice.{» «Task.{» «Done.{» «Withdrawal.{» «Reminder.{» «HandoverRequest.» «GoOn.» «FlowId.» «<task-notification>» ] 10000 }'"}]}],"Stop":[{"hooks":[{"type":"command","command":"/run/user/1001/nexus/next/flow/bin/flow-hook '{ Rested 10000 }'"}]}],"SessionEnd":[{"matcher":"clear","hooks":[{"type":"command","command":"/run/user/1001/nexus/next/flow/bin/flow-hook '{ Ended 10000 }'"}]},{"matcher":"prompt_input_exit|logout","hooks":[{"type":"command","command":"/run/user/1001/nexus/next/flow/bin/flow-hook '{ Left 10000 }'"}]}],"SessionStart":[{"matcher":"resume","hooks":[{"type":"command","command":"echo 'Your harness had ended, and is open again on this same conversation: what it had running in the background is gone.'"}]}]}» } ]
+        Json.{ «--settings» permissions JsonText.«{"defaultMode":"bypassPermissions"}» }
+        Json.{ «--settings» hooks Hooks.[
+          { UserPromptSubmit None Prompted.{ [ «<task-notification>» ] [ «<pasted_content » «</pasted_content » ] } }
+          { Stop None Rested }
+          { SessionEnd Some.clear Ended }
+          { SessionEnd Some.«prompt_input_exit|logout» Left }
+          { SessionStart Some.resume Reopened.«Your harness had ended, and is open again on this same conversation: what it had running in the background is gone.» } ] } ]
       [
         { NoClaudeAiConnectors [ Environment.{ ENABLE_CLAUDEAI_MCP_SERVERS «false» } ] }
         { NoConfiguredMcpServers [ Arguments.[ «--strict-mcp-config» ] ] }
@@ -34,7 +66,7 @@ Configure.{
         { NoBundledSkills [ Environment.{ CLAUDE_CODE_DISABLE_BUNDLED_SKILLS «1» } ] }
         { NoClaudeMd [ Environment.{ CLAUDE_CODE_DISABLE_CLAUDE_MDS «1» } ] }
         { NoGitInstructions [ Environment.{ CLAUDE_CODE_DISABLE_GIT_INSTRUCTIONS «1» } ] }
-        { NoAttributionReminder [ Property.{ attribution «{"commit":"","pr":""}» } ] }
+        { NoAttributionReminder [ Json.{ «--settings» attribution JsonText.«{"commit":"","pr":""}» } ] }
         { NoToolSearch [ List.{ «--disallowedTools» [ ToolSearch ] } ] }
         { NoBashTool [ List.{ «--disallowedTools» [ Bash ] } ] }
         { NoArtifactTool [ List.{ «--disallowedTools» [ Artifact ArtifactComments ArtifactData ArtifactCheck ] } ] }
@@ -42,21 +74,19 @@ Configure.{
       [ esc ]
       [ «ctrl+s» ]
       [] }
-    { codex
-      Codex
+    { Codex
       []
       [ { resume «» Session } ]
       [ { «--model» «» ModelName } { «-c» «model_reasoning_effort=» EffortLevel } { «-c» «model_instructions_file=» SystemPromptFile } ]
       [
         Environment.{ CODEX_HOME «/home/li/.local/state/nexus/next/flow/codex» }
         Arguments.[ «--no-daemon» «--ask-for-approval» «never» «--sandbox» «danger-full-access» «--dangerously-bypass-hook-trust» ]
-        Arguments.[ «-c» «hooks.UserPromptSubmit=[{hooks=[{type="command",command="/run/user/1001/nexus/next/flow/bin/flow-hook '{ Prompted.[ «Order.{» «Question.{» «Living.{» «Result.{» «Notice.{» «Task.{» «Done.{» «Withdrawal.{» «Reminder.{» «HandoverRequest.» «GoOn.» «FlowId.» «<task-notification>» ] 10000 }'"}]}]» ]
-        Arguments.[ «-c» «hooks.Stop=[{hooks=[{type="command",command="/run/user/1001/nexus/next/flow/bin/flow-hook '{ Rested 10000 }'"}]}]» ]
-        Arguments.[ «-c» «hooks.SessionEnd=[{hooks=[{type="command",command="/run/user/1001/nexus/next/flow/bin/flow-hook '{ Left 10000 }'"}]}]» ]
-        Arguments.[ «-c» «hooks.SessionStart=[{matcher="resume",hooks=[{type="command",command="echo 'Your harness had ended, and is open again on this same conversation: what it had running in the background is gone.'"}]}]» ]
-        Arguments.[ «-c» «mcp_servers.flow.command="/run/user/1001/nexus/next/flow/bin/flow-mcp"» ]
-        Arguments.[ «-c» «mcp_servers.flow.args=["{ flow «The Flow Nexus: one request, as its datom, answered with the answer’s datom. The sender is never written.\n\nAn address is { Role Domain }, as { Direction System }. A message goes to one with Send:\nSend.{ { Direction System } Question.«…» } gives Sent.q3w5, the id of what was sent: admitted, not yet read.\n\nWhat can be sent so:\nOrder.«…»  Question.«…»  Notice.«…»  Task.{ 30 «…» }, with its minutes  Living.{ «context» «his words» }\nResult.{ q3w5 «…» }, the answer to the Question q3w5  Done.{ h6j8 «…» }, the answer to the Task h6j8\nWithdrawal.{ q3w5 «…» }, to the one you asked: what you asked as q3w5 is asked no more\n\nWhat reaches you has its sender first, then its id: Question.{ { Direction System } q3w5 «…» } is asked by Direction System. You answer it by calling this tool with Send.{ { Direction System } Result.{ q3w5 «…» } }, before your turn ends: what you say in chat reaches no thread. A Task is answered in the same way with its Done; the others take no answer.\n\nInterrupt.{ { Code Example } Order.«…» } stops it, then sends.\nSendSeveral.[ ToOne.{ { Code Example } Order.«…» } ToSeveral.{ [ { Code Example } { Direction System } ] Notice.«…» } ]\nRemind.{ { Direction System } 30 «…» } reminds that address in 30 minutes.\nStart.{ Code Example } starts its flow, from its last handover where it gave one.  TakeDown.{ Code Example } ends it.\nRefresh.{ Code Example } asks it for its handover, and starts its next flow from it at once.\nHarnessReset.{ Code Example } ends its harness and opens it again, on the same conversation.\nKeep.«…» gives your own handover, the whole text as one string, in the place of the one before. Where it was asked for, your next flow is started from it at once, and takes your place: let that call be the last.\nRead.{ Code Example } shows its permaflow, and what is still open there.  Metaflows lists every address, MetaflowsWithIds with what runs.\nSendPermaflow.{ k7p2 Notice.«…» } and SendFlow.{ f58186 Notice.«…» } send by ID.\nMintPermaflow gives Minted.k7p2, a new permaflow, then EditPermaflow.{ k7p2 Address.{ Code Example } }, and so Model.Opus, Effort.Native.high, Purpose.«…», Modules.[ { Intent chat Single.0 } ], Features.[ NoBashTool ], Root./home/li/primary.\n\nDown.{ Code Example }: nothing runs there, and nothing sent there is kept. Refused.… says why a request was not done.» «One request, as its datom.» 10000 }"]» ]
-        Arguments.[ «-c» «mcp_servers.flow.env_vars=["FLOW_ID","FLOW_SOCKET"]» ]
+        Toml.{ «-c» hooks Hooks.[
+          { UserPromptSubmit None Prompted.{ [] [] } }
+          { Stop None Rested }
+          { SessionEnd None Left }
+          { SessionStart Some.resume Reopened.«Your harness had ended, and is open again on this same conversation: what it had running in the background is gone.» } ] }
+        Toml.{ «-c» mcp_servers Server.«{"env_vars":["FLOW_ID","FLOW_SOCKET"]}» }
         Arguments.[ «-c» «features.apps=false» ]
         Arguments.[ «-c» «tui.animations=false» ] ]
       [
@@ -70,12 +100,12 @@ Configure.{
       [ esc ]
       [ «ctrl+e» space «ctrl+u» ]
       [ «ctrl+y» backspace ] } ]
-  [ { Astra codex gpt-6.3-astra Native.medium 230000 }
-    { Fable claude claude-fable-5-2 Native.high 330000 }
-    { Haiku claude claude-haiku-5-5 Native.medium 100000 }
-    { Luna codex gpt-6-luna Native.medium 230000 }
-    { Opus claude claude-opus-5-6 Native.medium 280000 }
-    { Sol codex gpt-6.2-sol Native.high 272000 }
-    { Sonnet claude claude-sonnet-5-6 Native.medium 200000 }
-    { Terra codex gpt-6.1-terra Native.low 272000 } ]
+  [ { Astra Codex gpt-6.3-astra Native.medium 230000 }
+    { Fable Claude claude-fable-5-2 Native.high 330000 }
+    { Haiku Claude claude-haiku-5-5 Native.medium 100000 }
+    { Luna Codex gpt-6-luna Native.medium 230000 }
+    { Opus Claude claude-opus-5-6 Native.medium 280000 }
+    { Sol Codex gpt-6.2-sol Native.high 272000 }
+    { Sonnet Claude claude-sonnet-5-6 Native.medium 200000 }
+    { Terra Codex gpt-6.1-terra Native.low 272000 } ]
 }
