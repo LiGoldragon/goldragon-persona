@@ -5,7 +5,7 @@ Configure.{
   /home/li/primary
   { Outside Flow }
   [ Spirit Intent ]
-  «Your handover is due. Write what the next flow needs to go on from here, and give it by calling the flow tool with Keep.«…», the text whole. Let that call be the last: the next flow is started from it at once, and takes your place. What you have running ends with you.»
+  «Your handover is due. Write what the next flow needs to go on from here, and give it by calling the flow tool: Keep.«…» with the text whole, or Keep.`…` with the path of one file in your own flow folder that holds it whole. Let that call be the last: the next flow is started from it at once, and takes your place. What you have running ends with you.»
   «Go on from where you were cut off, and with what is still open for you.»
   3
   /run/user/1001/nexus/next/flow/bin/flow-hook
@@ -29,7 +29,7 @@ Remind.{ { Direction System } 30 «…» } reminds that address in 30 minutes.
 Start.{ Code example } starts its flow, from its last handover where it gave one.  TakeDown.{ Code example } ends it.
 Refresh.{ Code example } asks it for its handover, and starts its next flow from it at once.
 HarnessReset.{ Code example } ends its harness and opens it again, on the same conversation.
-Keep.«…» gives your own handover, the whole text as one string, in the place of the one before. Where it was asked for, your next flow is started from it at once, and takes your place: let that call be the last.
+Keep.«…» gives your own handover, the whole text as one string, in the place of the one before; Keep.`…` gives the path of one file that holds it whole, and the next flow reads that file before anything else. Where it was asked for, your next flow is started from it at once, and takes your place: let that call be the last.
 Read.{ Code example } shows its permaflow, and what is still open there.  Metaflows lists every address, MetaflowsWithIds with what runs.
 SendPermaflow.{ k7p2 Notice.«…» } and SendFlow.{ f58186 Notice.«…» } send by ID.
 MintPermaflow gives Minted.k7p2, a new permaflow, then EditPermaflow.{ k7p2 Address.{ Code example } }, and so Model.Opus, Effort.Native.high, Purpose.«…», Modules.[ { Intent chat Single.0 } ], Features.[ NoBashTool ], Root./home/li/primary.
