@@ -1,4 +1,4 @@
-Configure.{
+{
   { /run/user/1001/nexus/main/curriculum-runtime/curriculum/curriculum.sock 30000 }
   { Outside Flow }
   [ Spirit Intent ]
@@ -12,4 +12,5 @@ Configure.{
     { Sonnet Claude claude-sonnet-5-6 Native.medium 200000 }
     { Terra Codex gpt-6.1-terra Native.low 272000 } ]
   None
+  10000
 }

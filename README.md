@@ -37,12 +37,15 @@ places. A permaflow file here with no file in `main/` waits until its address is
 first started on Next.
 
 The directory `next/` is the authored form of what the new Flow Nexus holds, the
-one that runs beside `main` at the place `next`. Its Memory starts empty, and
-nothing replays these files into it: `settings.datom` is given whole, as
-`flow-meta-next "$(cat next/settings.datom)"`, and names the harnesses with what
-each feature does, the models with their refresh sizes, and the texts a thread
-is given; each other file is one permaflow, one `Edit` on a line, minted and set
-by `next/set.sh <file>`.
+one that runs beside `main` at the place `next`. Two of its files go into the
+directory it runs in, and `flow-compile` there makes them its archives, before
+its first start: `settings.datom`, what the Nexus decides by, and
+`programs.datom`, what its translator does things with, the harnesses with what
+each feature does and the texts a thread is given. While it runs each is given
+whole, `flow "Configure.$(cat next/settings.datom)"` to its socket
+`translator-meta` and `flow "$(cat next/programs.datom)"` to `tuning`. Its
+Matrix starts empty: each other file is one permaflow, one `Edit` on a line,
+minted and set by `next/set.sh <file>`.
 
 The directory `looks/` holds her looks: each picture the machine is shown by on
 Matrix, with the prompt it was made from.
