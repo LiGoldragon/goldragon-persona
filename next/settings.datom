@@ -6,7 +6,6 @@ Configure.{
   { Outside Flow }
   [ Spirit Intent ]
   «Your handover is due. Call the flow tool with Keep.{ { Role Domain } Text.«The whole handover» } for the whole text, or Keep.{ { Role Domain } Path./absolute/path } for one file in your own flow folder. Put your own address in place of { Role Domain }. Answer that the handover is given. Keep itself does not replace your flow. What you have running ends when your flow is closed.»
-  «Go on from where you were cut off, and with what is still open for you.»
   3
   /run/user/1001/nexus/next/flow/bin/flow-hook
   { /run/user/1001/nexus/next/flow/bin/flow-mcp
@@ -27,8 +26,8 @@ Interrupt.{ { Code example } Order.«…» } stops it, then sends.
 SendSeveral.[ ToOne.{ { Code example } Order.«…» } ToSeveral.{ [ { Code example } { Direction System } ] Notice.«…» } ]
 Remind.{ { Direction System } 30 «…» } reminds that address in 30 minutes.
 Start.{ Code example } starts it from its last flow’s handover; StartWith.{ { Code example } None } starts it without one. TakeDown.{ Code example } ends it.
-Refresh.{ Code example } starts its next flow from the handover it gave; if none is available it asks for one and the old flow stays. RefreshWith.{ { Code example } Some.Path./absolute/path } uses that file this once.
-HarnessReset.{ Code example } ends its harness and opens it again, on the same conversation.
+Refresh.{ Code example } starts its next flow from the handover it kept, and closes the old one; NoHandover: it kept none, and nothing was done. RefreshDue.f58186: that flow is in a turn, and is refreshed when it ends. RefreshWith.{ { Code example } Some.Path./absolute/path } uses that file this once.
+HarnessReset.{ Code example } ends its harness and opens it again, on the same conversation. A message to one whose harness is gone opens it so too.
 Keep.{ { Role Domain } Text.«The whole handover» } or Keep.{ { Role Domain } Path./absolute/path } gives your flow’s one handover; use your own address. When the next flow starts, the translator reads the file whole as it is then. Keep answers Kept; it does not start another flow.
 Read.{ Code example } shows its permaflow, and what is still open there.  Metaflows lists every address, MetaflowsWithIds with what runs.
 SendPermaflow.{ k7p2 Notice.«…» } and SendFlow.{ f58186 Notice.«…» } send by ID.
@@ -39,7 +38,7 @@ Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refus
   [ { Claude
       [ { --session-id «» Session } ]
       [ { --resume «» Session } ]
-      [ { --remote-control «New Flow » Title } { --name «New Flow » Title } { --system-prompt-file «» SystemPromptFile } { --model «» ModelName } { --effort «» EffortLevel } ]
+      [ { --remote-control «» Title } { --name «» Title } { --system-prompt-file «» SystemPromptFile } { --model «» ModelName } { --effort «» EffortLevel } ]
       [
         Arguments.[ --dangerously-skip-permissions ]
         Json.{ --mcp-config mcpServers Server.«{"type":"stdio","alwaysLoad":true}» }
@@ -48,8 +47,6 @@ Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refus
         Json.{ --settings hooks Hooks.[
           { UserPromptSubmit None Prompted.{ [ «<task-notification>» ] [ «<pasted_content » «</pasted_content » ] } }
           { Stop None Rested }
-          { SessionEnd Some.clear Ended }
-          { SessionEnd Some.prompt_input_exit|logout Left }
           { SessionStart Some.resume Reopened.«Your harness had ended, and is open again on this same conversation: what it had running in the background is gone.» } ] } ]
       [
         { NoClaudeAiConnectors [ Environment.{ ENABLE_CLAUDEAI_MCP_SERVERS false } ] }
@@ -84,7 +81,6 @@ Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refus
         Toml.{ -c hooks Hooks.[
           { UserPromptSubmit None Prompted.{ [] [] } }
           { Stop None Rested }
-          { SessionEnd None Left }
           { SessionStart Some.resume Reopened.«Your harness had ended, and is open again on this same conversation: what it had running in the background is gone.» } ] }
         Toml.{ -c mcp_servers Server.«{"env_vars":["FLOW_ID","FLOW_SOCKET"]}» }
         Arguments.[ -c features.apps=false ]
