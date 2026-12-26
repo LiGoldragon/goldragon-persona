@@ -29,7 +29,7 @@ Read.{ Code example } shows its permaflow, and what is still open there.  Metafl
 SendPermaflow.{ k7p2 Notice.«…» } and SendFlow.{ f58186 Notice.«…» } send by ID.
 MintPermaflow gives Minted.k7p2, a new permaflow, then EditPermaflow.{ k7p2 Address.{ Code example } }, and so Model.Opus, Effort.Native.high, Purpose.«…», Modules.[ { Intent chat Single.0 } ], Features.[ NoBashTool ], Root./home/li/primary. StartWith.{ { Code example } None } starts its first flow.
 
-Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refused.… says why a request was not done.»
+Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refused.… says why a request was not done; Refused.Unbegun: it did not begin what was put to it, as where a menu is open there.»
     «One request, as its datom.» }
   [ { Claude
       [ { --session-id «» Session } ]
@@ -38,13 +38,14 @@ Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refus
       [
         Arguments.[ --dangerously-skip-permissions ]
         Json.{ --mcp-config mcpServers Server.«{"type":"stdio","alwaysLoad":true}» }
-        List.{ --disallowedTools [ DesignSync EnterWorktree ExitWorktree Monitor RemoteTrigger LSP NotebookEdit PushNotification ReadNotifications ListAgents SendMessage ] }
+        List.{ --disallowedTools [ AskUserQuestion DesignSync EnterWorktree ExitWorktree Monitor RemoteTrigger LSP NotebookEdit PushNotification ReadNotifications ListAgents SendMessage ] }
         Json.{ --settings permissions JsonText.«{"defaultMode":"bypassPermissions"}» }
         Json.{ --settings hooks Hooks.[
           { UserPromptSubmit None Prompted.{ [ «<task-notification>» ] [ «<pasted_content » «</pasted_content » ] } }
           { PreToolUse None Prompted.{ [] [] } }
           { Stop None Rested }
           { StopFailure None Rested }
+          { SessionStart Some.clear Rested }
           { SessionStart Some.resume Reopened.«Your harness had ended, and is open again on this same conversation: what it had running in the background is gone.» } ] } ]
       [
         { NoClaudeAiConnectors [ Environment.{ ENABLE_CLAUDEAI_MCP_SERVERS false } ] }
@@ -68,7 +69,8 @@ Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refus
         { DirectionMatrix [ Arguments.[ --mcp-config /home/li/.local/state/nexus/main/direction-matrix/reference-0.9.0.json ] ] } ]
       [ esc ]
       [ ctrl+s ]
-      [] }
+      []
+      Some.working }
     { Codex
       []
       [ { resume «» Session } ]
@@ -80,7 +82,7 @@ Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refus
           { UserPromptSubmit None Prompted.{ [] [] } }
           { Stop None Rested }
           { SessionStart Some.resume Reopened.«Your harness had ended, and is open again on this same conversation: what it had running in the background is gone.» } ] }
-        Toml.{ -c mcp_servers Server.«{"env_vars":["FLOW_ID","FLOW_SOCKET"]}» }
+        Toml.{ -c mcp_servers Server.«{"env_vars":["FLOW_ID","FLOW_SOCKET"],"omit_tools_from":["deferred"]}» }
         Arguments.[ -c features.apps=false ]
         Arguments.[ -c tui.animations=false ] ]
       [
@@ -93,5 +95,6 @@ Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refus
         { NoShell [ Arguments.[ -c features.shell_tool=false ] Arguments.[ -c features.shell_snapshot=false ] Arguments.[ -c features.multi_agent=false ] Arguments.[ -c features.multi_agent_v2.disable_native_tools=true ] ] } ]
       [ esc ]
       [ ctrl+e space ctrl+u ]
-      [ ctrl+y backspace ] } ]
+      [ ctrl+y backspace ]
+      None } ]
 }

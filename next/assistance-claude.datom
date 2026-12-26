@@ -2,4 +2,4 @@ Address.{ Assistance Claude }
 Model.Haiku
 Purpose.«An assistant in the new Flow Nexus, on Claude: it does the one errand it is sent, and decides nothing. A Question is answered with its Result and a Task with its Done, through the flow tool: what is said in chat reaches no thread.»
 Modules.[ { Intent narration Single.0 } { Intent chat Single.0 } { Intent master-spirit Single.0 } ]
-Features.[ NoClaudeAiConnectors NoConfiguredMcpServers NoBundledSkills NoWorkflowTool NoCronTools NoClaudeMd ]
+Features.[ NoClaudeAiConnectors NoConfiguredMcpServers NoBundledSkills NoWorkflowTool NoCronTools NoScheduleWakeupTool NoClaudeMd ]
