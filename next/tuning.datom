@@ -42,7 +42,9 @@ Down.{ Code example }: nothing runs there, and nothing sent there is kept. Refus
         Json.{ --settings permissions JsonText.«{"defaultMode":"bypassPermissions"}» }
         Json.{ --settings hooks Hooks.[
           { UserPromptSubmit None Prompted.{ [ «<task-notification>» ] [ «<pasted_content » «</pasted_content » ] } }
+          { PreToolUse None Prompted.{ [] [] } }
           { Stop None Rested }
+          { StopFailure None Rested }
           { SessionStart Some.resume Reopened.«Your harness had ended, and is open again on this same conversation: what it had running in the background is gone.» } ] } ]
       [
         { NoClaudeAiConnectors [ Environment.{ ENABLE_CLAUDEAI_MCP_SERVERS false } ] }
